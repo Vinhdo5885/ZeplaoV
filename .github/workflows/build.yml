@@ -7,6 +7,9 @@ on:
     branches: [ main, master ]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,9 +32,24 @@ jobs:
       - name: Build Debug APK
         run: gradle assembleDebug --stacktrace
 
+      - name: Prepare APK file
+        run: cp app/build/outputs/apk/debug/app-debug.apk ZeplaoV-debug.apk
+
       - name: Upload Debug APK Artifact
         uses: actions/upload-artifact@v4
         with:
           name: ZeplaoV-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: ZeplaoV-debug.apk
           if-no-files-found: error
+
+      - name: Publish APK to GitHub Releases
+        if: github.event_name != 'pull_request'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: ZeplaoV Latest Build
+          body: |
+            Bản build tự động từ GitHub Actions (commit `${{ github.sha }}`).
+            Tải trực tiếp file `ZeplaoV-debug.apk` bên dưới để cài đặt trên Android.
+          make_latest: true
+          files: ZeplaoV-debug.apk
