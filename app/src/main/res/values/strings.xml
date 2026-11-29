@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZeplaoV</string>
+    <string name="xposed_description">Open-source LSPosed privacy and usability module for Zalo research</string>
+    <string name="version_format">Phiên bản %1$s • MIT Open Source</string>
+
+    <string name="status_active_title">LSPosed: Đang hoạt động</string>
+    <string name="status_active_subtitle">Cấu hình chia sẻ xuyên tiến trình đã sẵn sàng. Thay đổi công tắc có hiệu lực ngay.</string>
+    <string name="status_inactive_title">LSPosed: Chưa kích hoạt</string>
+    <string name="status_inactive_subtitle">Hãy bật ZeplaoV trong LSPosed, chọn phạm vi Zalo rồi khởi động lại ứng dụng.</string>
+
+    <string name="section_framework_hooks">Framework Hooks (Ổn định mọi phiên bản)</string>
+    <string name="section_protocol_hooks">Protocol Hooks (Cấu hình động qua JSON)</string>
+    <string name="section_classmap_json">Quản lý ClassMap (JSON)</string>
+
+    <string name="classmap_configured">Đã cấu hình %1$d target cho Zalo %2$s. Buộc dừng và mở lại Zalo sau khi đổi ClassMap.</string>
+    <string name="classmap_unconfigured">Chưa cấu hình ClassMap — các hook giao thức sẽ tự bỏ qua an toàn. Hãy nhấn Chỉnh sửa hoặc Nhập file .json.</string>
+
+    <string name="action_edit_json">Chỉnh sửa JSON</string>
+    <string name="action_import_json">Nhập .json</string>
+    <string name="action_export_json">Xuất .json</string>
+    <string name="action_clear_json">Xóa cấu hình</string>
+    <string name="action_save">Lưu</string>
+    <string name="action_cancel">Hủy</string>
+    <string name="action_load_template">Nạp mẫu</string>
+
+    <string name="dialog_classmap_title">Chỉnh sửa ClassMap JSON</string>
+    <string name="classmap_saved_restart_hint">Đã lưu ClassMap. Hãy buộc dừng và mở lại Zalo để áp dụng.</string>
+    <string name="classmap_cleared">Đã xóa cấu hình ClassMap.</string>
+    <string name="classmap_invalid_json">JSON không hợp lệ: %1$s</string>
+    <string name="classmap_import_success">Đã nhập %1$d target (Zalo %2$s). Hãy mở lại Zalo.</string>
+    <string name="classmap_export_success">Đã xuất file zeplaov-classmap.json.</string>
+    <string name="classmap_export_failed">Xuất file thất bại: %1$s</string>
+
+    <string name="feature_screenshot_bypass">Screenshot Bypass</string>
+    <string name="feature_screenshot_bypass_desc">Gỡ cờ FLAG_SECURE và SurfaceView.setSecure trên cửa sổ Zalo.</string>
+
+    <string name="feature_copy_bypass">Copy Bypass</string>
+    <string name="feature_copy_bypass_desc">Khôi phục menu chọn và sao chép văn bản mặc định của Android.</string>
+
+    <string name="feature_anti_seen">Anti-Seen (Chống đã xem)</string>
+    <string name="feature_anti_seen_desc">Chặn gửi sự kiện mark_read trước khi phát đi.</string>
+
+    <string name="feature_anti_recall">Anti-Recall (Chống thu hồi)</string>
+    <string name="feature_anti_recall_desc">Chặn luồng xử lý thu hồi tin nhắn chat.undo.</string>
+
+    <string name="feature_ghost_mode">Ghost Mode (Ẩn trạng thái online)</string>
+    <string name="feature_ghost_mode_desc">Chặn cập nhật trạng thái trực tuyến gửi đi.</string>
+
+    <string name="feature_anti_typing">Anti-Typing (Ẩn đang nhập)</string>
+    <string name="feature_anti_typing_desc">Chặn tín hiệu đang nhập văn bản gửi đi.</string>
+</resources>
